@@ -1,0 +1,11 @@
+{
+  "name": "lending-protocol",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test",
+    "fmt": "forge fmt",
+    "coverage": "forge coverage"
+  }
+}
